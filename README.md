@@ -2,17 +2,31 @@
 
 Parametric, 3D-printable accessories for Bineer slat tool boards (and compatible boards), generated with CadQuery.
 
-Each accessory reuses the board clip of the "Hanger pin S" from [Board hangers (Bineer and compatible)](https://makerworld.com/pl/models/1759254-board-hangers-bineer-and-compatible) on MakerWorld. That model is not included in this repo: download it yourself and save it as `reference/hanger_pin_s.stp`.
+Each accessory is a body attached to one or more parametric board clips. Clips hook behind the slat below and lock with a spring finger at the top.
+
+## Usage
 
 ```sh
 uv sync
-uv run python holders/box_28mm.py
+uv run python build.py --list
+uv run python build.py box_28mm
+uv run python build.py --all
 ```
 
-The script writes the STEP, STL, print-ready 3MF and a preview PNG to `out/`.
+A build validates the holder and writes STEP, STL and a print-ready 3MF to `out/`, and a preview to `docs/`. It then refreshes the catalog below. If validation fails, that holder is not written and the build exits with an error.
 
-See [AGENTS.md](AGENTS.md) for how the clip works, the design rules and how to add a new accessory, written for both people and coding agents.
+See [AGENTS.md](AGENTS.md) for how the clip works, the design rules and how to add a new holder, written for both people and coding agents.
 
-## Accessories
+## Catalog
 
-- `holders/box_28mm.py`: a 150 mm long tray for a 28 mm thick box, with 2 clips.
+<!-- catalog:start -->
+
+### `box_28mm`
+
+150 mm tray for a 28 mm thick box, 30 mm front lip, 2 clips at 100 mm pitch
+
+`uv run python build.py box_28mm`
+
+![box_28mm](docs/box_28mm.png)
+
+<!-- catalog:end -->

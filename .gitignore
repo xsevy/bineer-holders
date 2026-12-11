@@ -1,5 +1,3 @@
 out/
-reference/*.stp
-reference/*.step
 .venv/
 __pycache__/

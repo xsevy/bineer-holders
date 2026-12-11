@@ -1,0 +1,15 @@
+[project]
+name = "bineer-holders"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "cadquery>=2.8.0",
+    "lxml>=6.2.1",
+    "matplotlib>=3.11.2",
+    "networkx>=3.7",
+    "numpy>=2.5.5",
+    "rtree>=1.4.1",
+    "scipy>=1.18.1",
+    "shapely>=2.2.0",
+    "trimesh>=5.2.4",
+]
